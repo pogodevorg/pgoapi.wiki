@@ -1,4 +1,3 @@
-
 Main
 ====
 
@@ -6,11 +5,8 @@ Main
 
 API Reference
 =============
-- [Overview](api_functions)  
-- [Type Reference](types)
-
-
-
+- [**Overview**](api_functions)
+- [**Type Reference**](types)
 - [[player_update]]
 - [[get_player]]
 - [[get_inventory]]
