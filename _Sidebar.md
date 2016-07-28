@@ -1,12 +1,11 @@
-Main
-====
+pgoapi
+======
 
 - [[Home]]
 
-API Reference
-=============
-- [**Overview**](api_functions)
-- [**Type Reference**](types)
+### API Reference
+[**Functions**](api_functions)  
+[**Native Types**](types)
 - [[player_update]]
 - [[get_player]]
 - [[get_inventory]]
