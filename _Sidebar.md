@@ -9,7 +9,7 @@ API Reference
 - [Overview](api_functions)  
 - [Type Reference](types)
 
-***
+
 
 - [[player_update]]
 - [[get_player]]
