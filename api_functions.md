@@ -71,3 +71,5 @@
 | [[sfida_action]] | 804                   | Not yet released. |
 | [[sfida_dowser]] | 805                   | Not yet released. |
 | [[sfida_capture]] | 806                  | Not yet released. |
+
+Thanks to [POGOProtos by AeonLucid](https://github.com/AeonLucid/POGOProtos)
