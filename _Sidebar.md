@@ -2,6 +2,8 @@ pgoapi
 ======
 
 - [[Home]]
+- [[Installation]]
+- [[Usage]]
 
 ### API Reference
 [**Functions**](api_functions)  
