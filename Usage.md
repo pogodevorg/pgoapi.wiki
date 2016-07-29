@@ -48,7 +48,7 @@ If there are more complex types, like repeated fields and subtypes (which have f
 ...
 api.get_map_objects(
     latitude = lat, 
-    longitude = long, 
+    longitude = lng, 
     since_timestamp_ms = [0, 0, 0, 0], 
     cell_id = [<cell_id_1>, <cell_id_2>, <cell_id_3>, <cell_id_4>]
 )
