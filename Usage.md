@@ -19,14 +19,23 @@ The first one is very simple and can be executed directly over the api object:
 response = api.get_player()
 ```
 ### Advanced
-A more complex way which is thread-safe and supports chaining (more than one subrequest in a API call) has to be done over a separate request object, which cab be created over api.create_request():
+A more complex way which is thread-safe and supports chaining (more than one subrequest in a API call) has to be done over a separate request object, which can be created over api.create_request():
 ```python
 ...
 req = api.create_request()
 req.get_player()
 req.get_inventory()
-response_dict = req.call()
+response = req.call()
 ```
+
+## Output
+The output is currently just a dictionary which can be easily dumped/printed:
+```python
+...
+import pprint
+print('Response dictionary:\n\r{}'.format(pprint.PrettyPrinter(indent=4).pformat(response)))
+```
+
 ## Argument mapping
 Different API calls to the Pokemon Go server require certain arguments, like which Pokemon you want to release. In the API reference, all calls are described with the possible input arguments.  
 ```python
