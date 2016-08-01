@@ -11,7 +11,7 @@
 <!--- Table START -->
 | Field | Protobuf Type | Python Type | Label | Description |
 | ----- | ---- | ---- | ----- | ----------- |
-| pokemon_id | fixed64 | int/long | optional |  |
+| pokemon_id | uint64 | int/long | optional |  |
 | is_favorite | bool | boolean | optional |  |
 <!--- Table END -->
 
