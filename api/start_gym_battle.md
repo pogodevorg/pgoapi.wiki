@@ -13,7 +13,7 @@
 | ----- | ---- | ---- | ----- | ----------- |
 | gym_id | string | str/unicode | optional |  |
 | attacking_pokemon_ids | fixed64 | int/long (as list) | repeated |  |
-| defending_pokemon_id | uint64 | int/long | optional |  |
+| defending_pokemon_id | fixed64 | int/long | optional |  |
 | player_latitude | double | float | optional |  |
 | player_longitude | double | float | optional |  |
 <!--- Table END -->
