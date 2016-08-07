@@ -12,11 +12,11 @@ It came into being due to the efforts of the   [/r/pokemongodev](https://www.red
 Welcome to the Pokemon Go Map wiki
 Please don't submit bug reports about Pokémon not showing up, it's a known issue. Pokemon Go Map is aiming to bring a live visualization map of nearby Pokémon, Pokéstops and gyms in a form of a web-app as well as native phone applications.
 
-Video Setup:
+# Video Setup:
 
-Video Walkthrough
-German Amazon EC2 Tutorial
-Quick and Simple DigitalOcean Installer
+Video Walkthrough https://www.youtube.com/watch?v=RJKAulPCkRI
+German Amazon EC2 Tutorial https://www.youtube.com/watch?v=FxcVGrszl3I
+
 Basic Installation
 Prerequisites
 
