@@ -9,3 +9,7 @@ git clone https://github.com/tejado/pgoapi.git
 cd pgoapi
 python setup.py install
 ``` 
+
+## Windows-Users get xxhash lib here:  
+http://www.lfd.uci.edu/~gohlke/pythonlibs/#xxhash  
+choose the right one for your Python version and CPU architecture
