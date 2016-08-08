@@ -27,18 +27,18 @@ Installation will require Python 2.7 and Pip. If you already have these you can 
 You can install the required packages on Ubuntu by running the following command:
 
     sudo apt-get install python python-pip python-dev nodejs nodejs-legacy npm
-How to get it up & running (grunt included) on a fresh Ubuntu 16.04 VPS/VM. root is implied.
+### How to get it up & running (grunt included) on a fresh Ubuntu 16.04 VPS/VM. root is implied.
 
-apt install git nodejs npm python-pip nodejs-legacy python-dev
-git clone -b develop https://github.com/AHAAAAAAA/PokemonGo-Map.git
-cd PokemonGo-Map/
-pip install --upgrade pip
-pip install -r requirements.txt
-npm install
-npm install -g grunt-cli
-npm install node-sass
-grunt build
-Red Hat or CentOs or Fedora
+    apt install git nodejs npm python-pip nodejs-legacy python-dev
+    git clone -b develop https://github.com/AHAAAAAAA/PokemonGo-Map.git
+    cd PokemonGo-Map/
+    pip install --upgrade pip
+    pip install -r requirements.txt
+    npm install
+    npm install -g grunt-cli
+    npm install node-sass
+    grunt build
+    Red Hat or CentOs or Fedora
 
 You can install the required packages on Red Hat by running the following command:
 
