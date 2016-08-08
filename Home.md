@@ -48,17 +48,17 @@ You may also need to install the EPEL repository to install python-pip and pytho
 
     yum install python python-pip nodejs npm python-devel
 
-openSUSE
+### openSUSE
 
 You can install the required packages on openSUSE by running the following command:
 
-sudo zypper in python python-pip nodejs npm python-devel python-wsgiref
-Arch
+    sudo zypper in python python-pip nodejs npm python-devel python-wsgiref
+#### Arch
 
 You can install the required packages on Arch Linux by running the following command
 
-sudo pacman -S python2 python2-pip nodejs npm
-OS X (instructions with image here)
+    sudo pacman -S python2 python2-pip nodejs npm
+OS X (instructions with image [here](https://jonaharagon.github.io/PoGoMapWiki/#!Macintosh-Installation-and-requirements.md))
 
 OS X comes with some outdated Python packages (these instructions were tested on OS X El Capitan).
 
@@ -66,11 +66,11 @@ You will need to install pip and then upgrade a few python packages.
 
 Instructions (run everything, each on its own line):
 
-curl https://bootstrap.pypa.io/get-pip.py > get-pip.py
-sudo python ./get-pip.py
-sudo -H easy_install --upgrade six
-sudo -H easy_install --upgrade setuptools
-sudo -H pip install -r requirements.txt
+    curl https://bootstrap.pypa.io/get-pip.py > get-pip.py
+    sudo python ./get-pip.py
+    sudo -H easy_install --upgrade six
+    sudo -H easy_install --upgrade setuptools
+    sudo -H pip install -r requirements.txt
 To install node and npm, download and install the installer from https://nodejs.org/en/download/.
 
 Windows (instructions with image here)
