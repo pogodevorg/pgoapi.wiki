@@ -185,30 +185,30 @@ Once installed, opening a terminal (cmd.exe prompt) and typing in python ./runse
                         Define URL(s) to POST webhook information to
 ### Credentials and Downloading
 
-It is advised to create a separate Pokemon Club account (on their official website) to be used by the program to search for Pokemon. It's ill-advised to use the same account as that you use for the app. If the page is unavailable refresh the page every 5-10 minutes and it should allow signups eventually. It's also possible to use a Google account, in case of both services you can login without ever connecting to the actual game.
+It is advised to create a separate [Pokemon Club account (on their official website)](https://club.pokemon.com/us/pokemon-trainer-club/sign-up/) to be used by the program to search for Pokemon. It's ill-advised to use the same account as that you use for the app. If the page is unavailable refresh the page every 5-10 minutes and it should allow signups eventually. It's also possible to use a Google account, in case of both services you can login without ever connecting to the actual game.
 
 Then, download one of the following branches below:
-
-Download master (Stable builds)
-Download dev branch (Active development)
+To be updated:
+    Download master (Stable builds)
+    Download dev branch (Active development)
 The dev branch will have latest features from the development team, however it may be unstable at some times.
 
 Extract this zip file to any location.
 
-Install Dependencies
+### Install Dependencies
 
 Now, open a Terminal/Command Line (Win+R and cmd on Windows) and cd to the folder you extracted the zip file to.
 
-cd some/directory/
+    cd some/directory/
 In Windows you can also right click within the folder and select "Open Command Window Here."
 
 Then enter the following:
 
-pip install -r requirements.txt
-npm install
+    pip install -r requirements.txt
+    npm install
 :information_source: On openSUSE and possibly other Linux distributions you may have to run 'pip2' instead of 'pip' as 'pip' might run the incompatible Python 3 version of pip.
 
-Google Maps API key
+### Google Maps API key
 
 You will need to generate your own Google Maps API key and place it in your program directory to use this program. Here's a wiki entry on how to do this part.
 
@@ -216,15 +216,15 @@ Running
 
 To start the server, run the following command:
 
-python runserver.py -u [USERNAME] -p [PASSWORD] -st 10 -k [Google Maps API key] -l "[LOCATION]"
+    python runserver.py -u [USERNAME] -p [PASSWORD] -st 10 -k [Google Maps API key] -l "[LOCATION]"
 or for Google account:
 
-python runserver.py -a google -u [USERNAME] -p [PASSWORD] -st 10 -k [Google Maps API key] -l "[LOCATION]" 
+    python runserver.py -a google -u [USERNAME] -p [PASSWORD] -st 10 -k [Google Maps API key] -l "[LOCATION]" 
 Replacing [USERNAME] and [PASSWORD] with the Pokemon Club credentials you created previously, and [LOCATION] with any location, for example Washington, D.C or latitude and longitude coordinates, such as 38.9072 77.0369.
 
 Additionally, you can change the 10 after -st to any number. This number indicates the number of steps away from your location it should look, higher numbers being farther.
 
-HowTo make Map accessible in Windows Host with VMWare Linux Guest
+### HowTo make Map accessible in Windows Host with VMWare Linux Guest
 
 Set VMWare network to "Bridged Mode"
 
@@ -238,7 +238,7 @@ Accesss PokemonGo-Map in your host (Windows) Browser using the IP address of you
 Note: You need to replace all occurrences of eth0 with the name of your network adapter for all commands used in VMWare guest (Linux). You can find out your network adapter name and IP address using the following command in Linux terminal:
 ifconfig
 
-Other Information
+### Other Information
 
 Most effective input setups for finding pokemon:
 For one account:
@@ -252,7 +252,7 @@ For many accounts:
 --increase -sd from 10? --Help? Maybe there should be a discussion?
 --Not really a discussion. The scan delay is ten seconds as determined by Niantic on August 3rd. Doing more will result in missed pokemon.
 
-Project refactor
+### Project refactor
 
 As of 2016-07-20, support for the first implementation 'example.py' was dropped.
 Please use the refactored version present in the branch develop. 
