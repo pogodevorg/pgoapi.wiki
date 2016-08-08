@@ -38,14 +38,16 @@ You can install the required packages on Ubuntu by running the following command
     npm install -g grunt-cli
     npm install node-sass
     grunt build
-    Red Hat or CentOs or Fedora
+### Red Hat or CentOs or Fedora
 
 You can install the required packages on Red Hat by running the following command:
 
 You may also need to install the EPEL repository to install python-pip and python-devel.
 
-yum install epel-release
-yum install python python-pip nodejs npm python-devel
+    yum install epel-release
+
+    yum install python python-pip nodejs npm python-devel
+
 openSUSE
 
 You can install the required packages on openSUSE by running the following command:
