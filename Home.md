@@ -12,21 +12,21 @@ It came into being due to the efforts of the   [/r/pokemongodev](https://www.red
 Welcome to the Pokemon Go Map wiki
 Please don't submit bug reports about Pokémon not showing up, it's a known issue. Pokemon Go Map is aiming to bring a live visualization map of nearby Pokémon, Pokéstops and gyms in a form of a web-app as well as native phone applications.
 
-# Video Setup:
+### Video Setup:
 
 Video Walkthrough https://www.youtube.com/watch?v=RJKAulPCkRI
 German Amazon EC2 Tutorial https://www.youtube.com/watch?v=FxcVGrszl3I
 
-Basic Installation
+### Basic Installation
 Prerequisites
 
 Installation will require Python 2.7 and Pip. If you already have these you can skip to installation. Python 3 is not supported at all.
 
-Ubuntu or Debian
+### Ubuntu or Debian
 
 You can install the required packages on Ubuntu by running the following command:
 
-sudo apt-get install python python-pip python-dev nodejs nodejs-legacy npm
+    sudo apt-get install python python-pip python-dev nodejs nodejs-legacy npm
 How to get it up & running (grunt included) on a fresh Ubuntu 16.04 VPS/VM. root is implied.
 
 apt install git nodejs npm python-pip nodejs-legacy python-dev
