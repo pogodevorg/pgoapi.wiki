@@ -32,6 +32,7 @@ git clone https://github.com/keyphact/pgoapi.git
 cd pgoapi
 python setup.py install
 ```
+If that fails, instead use ```pip.exe install  git+https://github.com/tejado/pgoapi.git```
 
 Get a hold of an encrypt.dll file or compile your own, and place in "Drive Letter":\Windows\System32
 
