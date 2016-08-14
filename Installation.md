@@ -17,7 +17,7 @@ choose the right one for your Python version and CPU architecture
 
 Download Git for Windows [here](https://git-for-windows.github.io/) and install it.
 
-Download Python 2 (latest 2.7.12) [here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) and install it. When installing check that the python location gets appended to the PATH enviroment variable!
+Download Python 2 (latest 2.7.12) 32-bit:[here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi) 64-bit:[here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) and install it. When installing check that the python location gets appended to the PATH environment variable!
 
 Download xxhash lib here:
 http://www.lfd.uci.edu/~gohlke/pythonlibs/#xxhash  
