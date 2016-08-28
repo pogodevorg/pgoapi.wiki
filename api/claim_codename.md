@@ -4,7 +4,7 @@
 |---|---|
 | **API function** | claim_codename |
 | **Class Name:** | POGOProtos.Networking.Requests.Messages_pb2.ClaimCodenameMessage |
-| **File name:** | [POGOProtos/Networking/Requests/Messages/ClaimCodenameMessage.proto](https://github.com/tejado/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/ClaimCodenameMessage.proto) |
+| **File name:** | [POGOProtos/Networking/Requests/Messages/ClaimCodenameMessage.proto](https://github.com/pogodevorg/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/ClaimCodenameMessage.proto) |
 
 
 ## Input Arguments
