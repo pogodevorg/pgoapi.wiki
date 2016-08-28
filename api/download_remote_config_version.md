@@ -4,7 +4,7 @@
 |---|---|
 | **API function** | download_remote_config_version |
 | **Class Name:** | POGOProtos.Networking.Requests.Messages_pb2.DownloadRemoteConfigVersionMessage |
-| **File name:** | [POGOProtos/Networking/Requests/Messages/DownloadRemoteConfigVersionMessage.proto](https://github.com/tejado/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/DownloadRemoteConfigVersionMessage.proto) |
+| **File name:** | [POGOProtos/Networking/Requests/Messages/DownloadRemoteConfigVersionMessage.proto](https://github.com/pogodevorg/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/DownloadRemoteConfigVersionMessage.proto) |
 
 
 ## Input Arguments
