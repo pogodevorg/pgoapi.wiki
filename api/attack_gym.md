@@ -4,7 +4,7 @@
 |---|---|
 | **API function** | attack_gym |
 | **Class Name:** | POGOProtos.Networking.Requests.Messages_pb2.AttackGymMessage |
-| **File name:** | [POGOProtos/Networking/Requests/Messages/AttackGymMessage.proto](https://github.com/tejado/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/AttackGymMessage.proto) |
+| **File name:** | [POGOProtos/Networking/Requests/Messages/AttackGymMessage.proto](https://github.com/pogodevorg/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/AttackGymMessage.proto) |
 
 
 ## Input Arguments
