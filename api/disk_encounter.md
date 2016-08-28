@@ -4,7 +4,7 @@
 |---|---|
 | **API function** | disk_encounter |
 | **Class Name:** | POGOProtos.Networking.Requests.Messages_pb2.DiskEncounterMessage |
-| **File name:** | [POGOProtos/Networking/Requests/Messages/DiskEncounterMessage.proto](https://github.com/tejado/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/DiskEncounterMessage.proto) |
+| **File name:** | [POGOProtos/Networking/Requests/Messages/DiskEncounterMessage.proto](https://github.com/pogodevorg/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/DiskEncounterMessage.proto) |
 
 
 ## Input Arguments
