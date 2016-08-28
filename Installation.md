@@ -1,10 +1,10 @@
 ## Installation (lib only - without pokecli etc.)
 
-    pip.exe install  git+https://github.com/tejado/pgoapi.git
+    pip.exe install  git+https://github.com/pogodevorg/pgoapi.git
 
 ## Alternative: setup.py installation
 ```sh
-git clone https://github.com/tejado/pgoapi.git
+git clone https://github.com/pogodevorg/pgoapi.git
 cd pgoapi
 python setup.py install
 ```
@@ -28,11 +28,11 @@ choose the right one for your Python version and CPU architecture
 
 Open command prompt or Windows Powershell (recommended)
 ```sh
-git clone https://github.com/keyphact/pgoapi.git
+git clone https://github.com/pogodevorg/pgoapi.git
 cd pgoapi
 python setup.py install
 ```
-If that fails, instead use ```pip.exe install  git+https://github.com/tejado/pgoapi.git```
+If that fails, instead use ```pip.exe install  git+https://github.com/pogodevorg/pgoapi.git```
 
 Get a hold of an encrypt.dll file or compile your own, and place in "Drive Letter":\Windows\System32
 
