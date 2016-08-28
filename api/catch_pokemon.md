@@ -4,7 +4,7 @@
 |---|---|
 | **API function** | catch_pokemon |
 | **Class Name:** | POGOProtos.Networking.Requests.Messages_pb2.CatchPokemonMessage |
-| **File name:** | [POGOProtos/Networking/Requests/Messages/CatchPokemonMessage.proto](https://github.com/tejado/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/CatchPokemonMessage.proto) |
+| **File name:** | [POGOProtos/Networking/Requests/Messages/CatchPokemonMessage.proto](https://github.com/pogodevorg/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/CatchPokemonMessage.proto) |
 
 
 ## Input Arguments
