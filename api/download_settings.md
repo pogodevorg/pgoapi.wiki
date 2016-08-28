@@ -4,7 +4,7 @@
 |---|---|
 | **API function** | download_settings |
 | **Class Name:** | POGOProtos.Networking.Requests.Messages_pb2.DownloadSettingsMessage |
-| **File name:** | [POGOProtos/Networking/Requests/Messages/DownloadSettingsMessage.proto](https://github.com/tejado/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/DownloadSettingsMessage.proto) |
+| **File name:** | [POGOProtos/Networking/Requests/Messages/DownloadSettingsMessage.proto](https://github.com/pogodevorg/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/DownloadSettingsMessage.proto) |
 
 
 ## Input Arguments
