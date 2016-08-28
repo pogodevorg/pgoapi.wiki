@@ -4,7 +4,7 @@
 |---|---|
 | **API function** | add_fort_modifier |
 | **Class Name:** | POGOProtos.Networking.Requests.Messages_pb2.AddFortModifierMessage |
-| **File name:** | [POGOProtos/Networking/Requests/Messages/AddFortModifierMessage.proto](https://github.com/tejado/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/AddFortModifierMessage.proto) |
+| **File name:** | [POGOProtos/Networking/Requests/Messages/AddFortModifierMessage.proto](https://github.com/pogodevorg/pgoapi/tree/master/pgoapi/protos/POGOProtos_src/Networking/Requests/Messages/AddFortModifierMessage.proto) |
 
 
 ## Input Arguments
